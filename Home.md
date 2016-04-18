@@ -7,11 +7,11 @@ Zawiera podstawowe pliki które można użyć w swojej misji.
 Wszystko wewnątrz plików jest opisane (lub będzie).  
 
 ## Jak tego użyć?
-[Pobierz i rozpakuj repo](https://bitbucket.org/dom4n/co_10_templatka.altis/get/master.zip) lub  
-[zobacz jakie pliki się w nim zawierają](https://bitbucket.org/dom4n/co_10_templatka.altis/src) i skopiuj co potrzebujesz.
+[Pobierz i rozpakuj repo](https://github.com/Dom4n/Templatka-ACC/archive/master.zip) lub  
+[zobacz jakie pliki się w nim zawierają](https://github.com/Dom4n/Templatka-ACC) i skopiuj co potrzebujesz.
 
 ## Co jeszcze tutaj jest?
-[W tej WIKI są również zawarte przydatne skrypty do tworzenia misji.](https://bitbucket.org/dom4n/co_10_templatka.altis/wiki/Skypty)  
+[W tej WIKI są również zawarte przydatne skrypty do tworzenia misji.](https://github.com/Dom4n/Templatka-ACC/wiki/Przydatne-skypty)  
 [W dziale *Downloads* znajdują się manuale do DAC`a.](https://bitbucket.org/dom4n/co_10_templatka.altis/downloads)
 
 
