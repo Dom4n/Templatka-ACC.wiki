@@ -16,4 +16,4 @@ Wszystko wewnątrz plików jest opisane (lub będzie).
 
 
 ## Jeśli chcesz pomóc przy tworzeniu templatki.
-Zapytaj Domana jak się używa Bitbucketa (git`a). Jest to naprawdę proste i przyjemne. Im więcej dobrych MM będzie się udzielało stworzymy naprawdę fajną podstawę misji którą każdy MM będzie mógł dowolnie rozwinąć.
+Zapytaj Domana jak się używa Githuba (git`a). Jest to naprawdę proste i przyjemne jeśli się wie co i jak należy zrobić. Im więcej dobrych MM będzie się udzielało stworzymy naprawdę fajną podstawę misji którą każdy MM będzie mógł dowolnie rozwinąć.
